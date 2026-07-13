@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Download Video TikTok & Instagram</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="title">⬇ Web Download Video</h1>
+            <p class="subtitle">TikTok · Instagram · Reel · Stories · IGTV</p>
+            <p class="subtitle" style="font-size:0.9rem; color:#94a3b8;">Tanpa Watermark — Kualitas HD</p>
+
+            <form id="download-form" class="form">
+                <div class="input-group">
+                    <input type="url" id="url-input" placeholder="Tempel URL video di sini..." required>
+                </div>
+                <div class="platform-select">
+                    <label><input type="radio" name="platform" value="tiktok" checked> TikTok</label>
+                    <label><input type="radio" name="platform" value="instagram"> Instagram</label>
+                </div>
+                <button type="submit" id="download-btn">⬇ DOWNLOAD SEKARANG</button>
+            </form>
+
+            <!-- Progress Bar -->
+            <div id="progress-container" style="display:none; margin-top:20px;">
+                <div class="progress-bar">
+                    <div id="progress-fill" style="width:0%;"></div>
+                </div>
+                <p id="progress-message" style="color:#94a3b8; font-size:0.9rem; margin-top:8px;">Memulai...</p>
+            </div>
+
+            <!-- Log area -->
+            <div id="log-container" style="display:none; margin-top:15px;">
+                <div id="log-area"></div>
+            </div>
+
+            <!-- Toast notification -->
+            <div id="toast" class="toast"></div>
+        </div>
+        <footer class="footer">
+            <p>web by athaa</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
